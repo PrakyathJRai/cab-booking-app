@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+**/dist/
+build/
+**/build/
+
+# Generated Prisma files
+server/generated/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Deployment
+.vercel/
+
+# Generated TypeScript files
+server/src/**/*.js
+server/src/**/*.d.ts
+server/src/**/*.map
+
+# Generated Prisma config artifacts
+server/prisma.config.d.ts
+server/prisma.config.d.ts.map
+server/prisma.config.js.map
+
+# Generated Prisma configuration files
+server/prisma.config.js
+server/prisma.config.js.map
+server/prisma.config.d.ts
+server/prisma.config.d.ts.map
